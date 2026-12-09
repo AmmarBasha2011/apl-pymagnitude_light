@@ -1,20 +1,20 @@
 {
-  "name": "pymagnitude_light",
-  "package": "pymagnitude-light",
-  "version": "1.0.0",
-  "title": "مكتبة pymagnitude_light — مكتبة pymagnitudelight للغة APL للغة APL",
-  "description": "مكتبة pymagnitudelight للغة APL. كلمات عربية للغة APL تلف حزمة pymagnitudelight.",
-  "entry": "pymagnitude_light_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pymagnitude-light"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pymagnitude_light"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pymagnitude_light"
+ "name": "pymagnitude_light",
+ "package": "pymagnitude-light",
+ "version": "1.0.0",
+ "title": "مكتبة pymagnitude_light للغة APL",
+ "description": "مكتبة pymagnitudelight للغة APL. كلمات عربية للغة APL تلف حزمة pymagnitudelight.",
+ "entry": "pymagnitude_light_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pymagnitude-light"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pymagnitude_light"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pymagnitude_light"
 }
